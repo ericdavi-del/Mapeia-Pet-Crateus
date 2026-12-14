@@ -1,0 +1,35 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--canvas);
+  font-synthesis: none;
+  --brand: #004d80;
+  --brand-hover: #003b64;
+  --coral: #f15e3d;
+  --mint: #ace8df;
+  --yellow: #f7d87c;
+  --lavender: #cfceef;
+  --muted: #4e5966;
+  --line: #d4d9e1;
+  --ink: #243246;
+  --canvas: #f5f6f8;
+  --surface: #fff;
+  --soft: #edf1f6;
+  --warm: color-mix(in srgb, var(--yellow) 36%, var(--surface));
+  --warm-ink: #714719;
+  --focus: #315dad;
+  --error: #992d2a;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+h1, h2, h3, p, figure { margin: 0; }
+
+button { font: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}

@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist-ssr/
+uploads/
+*.log
+*.pem
+*.key
+desktop.ini

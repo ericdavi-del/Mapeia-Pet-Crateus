@@ -1,0 +1,143 @@
+.report-page {
+  padding-block: clamp(1.75rem, 3vw, 3rem);
+}
+
+.report-page h1 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+.report-lead {
+  margin-block: 0.55rem 1.75rem;
+  color: var(--muted);
+}
+
+.report-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.3vw, 2rem);
+}
+
+.report-card,
+.report-guide {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(1rem, 2.2vw, 2rem);
+  border-radius: 1.15rem;
+  background: var(--surface);
+}
+
+.report-card h2 { font-size: 1.25rem; }
+.report-hint { color: var(--muted); font-size: 0.8rem; overflow-wrap: anywhere; }
+
+.report-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.report-field {
+  min-width: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.report-field label, .report-check { font-size: 0.85rem; font-weight: 650; }
+
+.report-field input:not([type="file"]),
+.report-field select {
+  width: 100%;
+  min-height: 2.65rem;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font: inherit;
+}
+
+.report-upload {
+  position: relative;
+  display: grid;
+  place-content: center;
+  gap: 0.4rem;
+  min-height: 5.5rem;
+  padding: 0.7rem;
+  border: 1px dashed #8d99aa;
+  border-radius: 0.65rem;
+  background: var(--canvas);
+  text-align: center;
+}
+
+.report-upload:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+.report-upload input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.report-upload input[aria-invalid="true"] + p { color: var(--error); }
+
+.report-guide { background: color-mix(in srgb, var(--mint) 30%, var(--surface)); }
+.report-privacy { background: var(--warm); color: var(--warm-ink); }
+.report-guide h2 { max-width: 17ch; font-size: clamp(1.35rem, 2.2vw, 1.95rem); }
+.report-guide ol { display: grid; gap: 1.5rem; margin: 0.4rem 0; padding-left: 1.4rem; }
+.report-guide li p, .report-privacy p { margin-top: 0.35rem; color: var(--muted); line-height: 1.5; }
+.report-guide li p, .report-privacy { font-size: 0.85rem; }
+.report-guide .button { justify-self: start; }
+
+.report-privacy { padding: 0.8rem; border-radius: 0.5rem; }
+.report-check { display: flex; align-items: flex-start; gap: 0.4rem; }
+.report-check input { accent-color: var(--brand); }
+.report-submit { justify-self: center; width: min(100%, 23rem); }
+.report-confirmation { padding-block: clamp(2rem, 5.5vw, 5rem); }
+
+.report-success {
+  max-width: 38rem;
+  margin-inline: auto;
+  gap: clamp(1rem, 2.6vw, 2rem);
+  text-align: center;
+}
+
+.report-success-mark {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 3.25rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--brand-hover);
+  font-size: 1.4rem;
+  font-weight: 750;
+}
+
+.report-success-summary h1 { margin-bottom: 0.85rem; line-height: 1.17; }
+.report-success-summary p, .report-next p { color: var(--muted); line-height: 1.5; }
+.report-success-summary p + p { margin-top: 0.3rem; }
+.report-success-summary strong { color: var(--ink); overflow-wrap: anywhere; }
+
+.report-next {
+  padding: 1rem;
+  border-radius: 0.65rem;
+  background: var(--soft);
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.report-next h2 { margin-bottom: 0.3rem; font-size: 0.95rem; }
+.report-success-actions { display: grid; gap: 0.55rem; }
+.button.report-whatsapp {
+  justify-self: stretch;
+  gap: 0.35rem;
+  border-color: #146c43;
+  background: #146c43;
+  color: white;
+}
+
+.button.report-whatsapp:hover { border-color: #105738; background: #105738; }
+
+@media (max-width: 760px) {
+  .report-layout { grid-template-columns: 1fr; }
+  .report-guide { grid-row: 1; }
+}
+
+@media (max-width: 430px) {
+  .report-fields { grid-template-columns: 1fr; }
+}

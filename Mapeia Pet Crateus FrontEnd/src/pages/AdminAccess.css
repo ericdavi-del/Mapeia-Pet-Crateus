@@ -1,0 +1,18 @@
+.admin-access {
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.admin-panel {
+  width: min(100%, 29rem);
+  min-height: 31.5rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 3.2vw, 2.4rem);
+}
+
+.admin-description { margin-bottom: 0.9rem; }
+.admin-form .primary { margin-top: 0.65rem; }
+
+@media (max-width: 520px) {
+  .admin-panel { min-height: auto; }
+  .admin-form .signup-fields { grid-template-columns: 1fr; }
+}

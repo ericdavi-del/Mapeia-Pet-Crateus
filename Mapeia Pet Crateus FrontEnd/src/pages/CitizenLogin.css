@@ -1,0 +1,108 @@
+.citizen-login {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding-block: clamp(2rem, 4.2vw, 4.5rem);
+}
+
+.citizen-login-centered {
+  grid-template-columns: minmax(0, 28.5rem);
+  justify-content: center;
+}
+
+.citizen-login-centered .citizen-panel {
+  padding-inline: clamp(1.3rem, 3.3vw, 2.35rem);
+}
+
+.citizen-intro,
+.citizen-panel {
+  min-width: 0;
+  border-radius: 1.35rem;
+}
+
+.citizen-intro {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.35rem, 2.65vw, 2.75rem);
+  background: color-mix(in srgb, var(--lavender) 32%, var(--surface));
+}
+
+.citizen-intro h1 {
+  font-size: clamp(2rem, 3.25vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.citizen-intro > p:not(.eyebrow) {
+  max-width: 38ch;
+  margin: 1.3rem 0 2.75rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.citizen-intro img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 960 / 570;
+  object-fit: cover;
+  margin-top: auto;
+  border-radius: 1rem;
+}
+
+.citizen-panel {
+  display: grid;
+  align-items: center;
+  min-height: 32rem;
+  padding: clamp(1.4rem, 3.4vw, 3.6rem);
+  background: var(--surface);
+}
+
+.login-form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.login-form .eyebrow { margin-bottom: 0.2rem; }
+.login-form .eyebrow span { margin-inline: 0.55rem; }
+.login-form h1, .login-form h2 { margin-bottom: 0.35rem; font-size: clamp(1.4rem, 2.4vw, 2.15rem); line-height: 1.2; }
+.citizen-login-centered .login-form h1 { font-size: clamp(1.25rem, 2.15vw, 1.55rem); }
+.login-field { display: grid; gap: 0.45rem; }
+.login-field label { font-size: 0.85rem; font-weight: 650; }
+
+.login-field input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font: inherit;
+}
+
+.login-hint, .login-error {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.login-error { color: var(--error); }
+.signup-button { border-color: var(--ink); }
+
+.signup-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.citizen-signup .primary { margin-top: 0.65rem; }
+
+@media (max-width: 425px) {
+  .signup-fields { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .citizen-login:not(.citizen-login-centered) { grid-template-columns: 1fr; }
+  .citizen-panel { min-height: auto; }
+}
